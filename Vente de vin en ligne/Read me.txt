@@ -1,0 +1,43 @@
+E-commerce Vin — Calcul du CA en ligne (ETL + Power BI)
+
+
+Objectif : 
+
+Calculer le chiffre d’affaires en ligne à partir de trois fichiers sources, consolider en un dataset unique contenant les variables essentielles, puis analyser les relations clés via Power BI.
+
+Stack. Python (pandas), Power BI (DAX), Power Query, Git/GitHub.
+
+
+Questions clés:
+
+Quel est le CA total en ligne ?
+
+Quels sont les meilleures ventes? 
+
+Lister les anomalies.
+
+
+
+Données:
+
+orders.csv — commande_id, client_id, date, total_ht, remise, taxe, canal, statut
+
+order_lines.csv — commande_id, produit_id, quantité, prix_unitaire, type_vin (rouge/blanc/rosé/bulles)
+
+customers.csv — client_id, pays/ville, segment, date_inscription
+
+
+
+
+Méthodologie:
+
+Préparation (types, formats de dates, libellés, clés)
+
+Consolidation des 3 fichiers pour en faire un clair (nettoyage.xlsx)
+
+Calculs : CA, mediane, écart type, prix moyen
+
+Power BI : graphiques, pages de dashboard
+
+
+
